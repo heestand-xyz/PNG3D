@@ -1,3 +1,4 @@
+import Foundation
 import SwiftUI
 import AsyncGraphics
 
@@ -8,9 +9,23 @@ public struct PNG3DView<Placeholder: View>: View {
         case failed(LoadError)
     }
     
-    public enum LoadError: Error {
+    public enum LoadError: LocalizedError, CustomLocalizedStringResourceConvertible {
         case fileNotFound
         case fileLoadFailed(Error)
+
+        public var errorDescription: String? {
+            String(localized: localizedStringResource)
+        }
+
+        public var localizedStringResource: LocalizedStringResource {
+            let catalog: LocalizedStringResource.BundleDescription = .atURL(Bundle.module.bundleURL)
+            return switch self {
+            case .fileNotFound:
+                .init("error.load.fileNotFound", defaultValue: "The PNG3D file was not found.", bundle: catalog)
+            case .fileLoadFailed(let error):
+                .init("error.load.fileLoadFailed", defaultValue: "The PNG3D file could not be loaded. \(error.localizedDescription)", bundle: catalog)
+            }
+        }
     }
     
     private let url: URL?

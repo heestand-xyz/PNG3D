@@ -4,6 +4,7 @@ import PackageDescription
 
 let package = Package(
     name: "PNG3D",
+    defaultLocalization: "en",
     platforms: [
         .iOS(.v17),
         .tvOS(.v17),
@@ -22,7 +23,8 @@ let package = Package(
     targets: [
         .target(
             name: "PNG3D",
-            dependencies: ["AsyncGraphics", "Zip"]),
+            dependencies: ["AsyncGraphics", "Zip"],
+            resources: [.process("Localizable.xcstrings")]),
         .testTarget(
             name: "PNG3DTests",
             dependencies: ["PNG3D"]),

@@ -12,7 +12,7 @@ public struct PNG3D {
     private static let layersName: String = "layers"
     private static let layerName: String = "layer"
     
-    public enum PNG3DError: LocalizedError {
+    public enum PNG3DError: LocalizedError, CustomLocalizedStringResourceConvertible {
         case noFolderFound
         case noInfoFileFound
         case noLayersFolderFound
@@ -20,22 +20,28 @@ public struct PNG3D {
         case invalidArchive
         case unsafeArchivePath
         case invalidResolution
+
         public var errorDescription: String? {
-            switch self {
+            String(localized: localizedStringResource)
+        }
+
+        public var localizedStringResource: LocalizedStringResource {
+            let catalog: LocalizedStringResource.BundleDescription = .atURL(Bundle.module.bundleURL)
+            return switch self {
             case .noFolderFound:
-                return "PNG3D - No Folder Found"
+                .init("error.png3d.noFolderFound", defaultValue: "The PNG3D folder was not found.", bundle: catalog)
             case .noInfoFileFound:
-                return "PNG3D - No Info File Found"
+                .init("error.png3d.noInfoFileFound", defaultValue: "The PNG3D info file was not found.", bundle: catalog)
             case .noLayersFolderFound:
-                return "PNG3D - No Layers Folder Found"
+                .init("error.png3d.noLayersFolderFound", defaultValue: "The PNG3D layers folder was not found.", bundle: catalog)
             case .noLayerFileFound(let index):
-                return "PNG3D - No Layer File Found at Index \(index)"
+                .init("error.png3d.noLayerFileFound", defaultValue: "The PNG3D layer file at index \(String(index)) was not found.", bundle: catalog)
             case .invalidArchive:
-                return "PNG3D - Invalid Archive"
+                .init("error.png3d.invalidArchive", defaultValue: "The PNG3D archive is invalid.", bundle: catalog)
             case .unsafeArchivePath:
-                return "PNG3D - Unsafe Archive Entry"
+                .init("error.png3d.unsafeArchivePath", defaultValue: "The PNG3D archive contains an unsafe path.", bundle: catalog)
             case .invalidResolution:
-                return "PNG3D - Resolution Dimensions Must Be Positive"
+                .init("error.png3d.invalidResolution", defaultValue: "The PNG3D resolution must be positive in every dimension.", bundle: catalog)
             }
         }
     }

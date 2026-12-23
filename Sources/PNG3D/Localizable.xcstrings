@@ -1,0 +1,159 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "error.load.fileLoadFailed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The PNG3D file could not be loaded. %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PNG3Dファイルを読み込めませんでした。%@"
+          }
+        }
+      }
+    },
+    "error.load.fileNotFound" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The PNG3D file was not found."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PNG3Dファイルが見つかりませんでした。"
+          }
+        }
+      }
+    },
+    "error.png3d.invalidArchive" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The PNG3D archive is invalid."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PNG3Dアーカイブが無効です。"
+          }
+        }
+      }
+    },
+    "error.png3d.invalidResolution" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The PNG3D resolution must be positive in every dimension."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PNG3Dの解像度はすべての軸で正の値である必要があります。"
+          }
+        }
+      }
+    },
+    "error.png3d.noFolderFound" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The PNG3D folder was not found."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PNG3Dフォルダが見つかりませんでした。"
+          }
+        }
+      }
+    },
+    "error.png3d.noInfoFileFound" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The PNG3D info file was not found."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PNG3Dの情報ファイルが見つかりませんでした。"
+          }
+        }
+      }
+    },
+    "error.png3d.noLayerFileFound" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The PNG3D layer file at index %@ was not found."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "インデックス%@のPNG3Dレイヤーファイルが見つかりませんでした。"
+          }
+        }
+      }
+    },
+    "error.png3d.noLayersFolderFound" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The PNG3D layers folder was not found."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PNG3Dのレイヤーフォルダが見つかりませんでした。"
+          }
+        }
+      }
+    },
+    "error.png3d.unsafeArchivePath" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The PNG3D archive contains an unsafe path."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PNG3Dアーカイブに安全でないパスが含まれています。"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}
